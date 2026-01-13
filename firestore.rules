@@ -1,0 +1,11 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Applications collection - write only from Cloud Functions
+    match /applications/{applicationId} {
+      // No direct client access - only Cloud Functions can write
+      allow read, write: if false;
+    }
+  }
+}

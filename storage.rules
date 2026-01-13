@@ -1,0 +1,11 @@
+rules_version = '2';
+
+service firebase.storage {
+  match /b/{bucket}/o {
+    // Submissions folder - Cloud Functions generate signed URLs for uploads
+    match /submissions/{allPaths=**} {
+      // No direct client access - only via signed URLs
+      allow read, write: if false;
+    }
+  }
+}

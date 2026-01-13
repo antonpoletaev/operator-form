@@ -1,0 +1,28 @@
+{
+  "name": "microagi-operator-form",
+  "version": "1.0.0",
+  "description": "MicroAGI Operator Application Form - Video submission portal",
+  "scripts": {
+    "deploy": "firebase deploy",
+    "deploy:hosting": "firebase deploy --only hosting",
+    "deploy:functions": "firebase deploy --only functions",
+    "deploy:firestore": "firebase deploy --only firestore",
+    "deploy:storage": "firebase deploy --only storage",
+    "logs": "firebase functions:log",
+    "serve": "firebase emulators:start",
+    "setup": "cd functions && npm install && cd ..",
+    "lint": "cd functions && npm run lint && cd .."
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MicroAGI-Labs/operator-form"
+  },
+  "keywords": [
+    "firebase",
+    "video-upload",
+    "operator-screening"
+  ],
+  "author": "MicroAGI, Inc.",
+  "private": true,
+  "devDependencies": {}
+}
