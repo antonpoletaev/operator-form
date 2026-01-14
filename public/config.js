@@ -4,14 +4,14 @@
  */
 
 const CONFIG = {
-  // Firebase Functions endpoints (UPDATE after deployment)
+  // Firebase Functions endpoints
   functions: {
-    generateUploadUrl: 'https://asia-south1-YOUR_PROJECT_ID.cloudfunctions.net/generateUploadUrl',
-    submitApplication: 'https://asia-south1-YOUR_PROJECT_ID.cloudfunctions.net/submitApplication',
+    generateUploadUrl: 'https://europe-west3-operator-form.cloudfunctions.net/generateUploadUrl',
+    submitApplication: 'https://europe-west3-operator-form.cloudfunctions.net/submitApplication',
   },
 
-  // reCAPTCHA Site Key (UPDATE after creating reCAPTCHA keys)
-  recaptchaSiteKey: 'YOUR_RECAPTCHA_SITE_KEY',
+  // reCAPTCHA Site Key
+  recaptchaSiteKey: '6LeJ2UosAAAAAOguH06PLvf7rYgbpMxKJVPKok0n',
 
   // Video Requirements
   video: {

@@ -4,10 +4,10 @@
  */
 
 module.exports = {
-  // GCP Project Configuration (UPDATE THESE)
-  projectId: 'YOUR_PROJECT_ID', // e.g., 'microagi-prod-123456'
-  region: 'asia-south1', // Mumbai region, closest to India
-  storageBucket: 'YOUR_PROJECT_ID.appspot.com', // Default Firebase Storage bucket
+  // GCP Project Configuration
+  projectId: 'operator-form',
+  region: 'europe-west3', // Frankfurt region, balanced for India & South Africa
+  storageBucket: 'operator-form.appspot.com', // Default Firebase Storage bucket
 
   // Video Requirements
   video: {
@@ -29,10 +29,10 @@ module.exports = {
     },
   },
 
-  // reCAPTCHA Configuration (UPDATE AFTER CREATING RECAPTCHA KEYS)
+  // reCAPTCHA Configuration
   recaptcha: {
-    siteKey: 'YOUR_RECAPTCHA_SITE_KEY', // Public key for frontend
-    secretKey: 'YOUR_RECAPTCHA_SECRET_KEY', // Secret key for backend (store in .env)
+    siteKey: '6LeJ2UosAAAAAOguH06PLvf7rYgbpMxKJVPKok0n', // Public key for frontend
+    secretKey: '6LeJ2UosAAAAAA50cbhX910F2g_NUwi_CIyi2aG6', // Secret key for backend (store in .env)
     minimumScore: 0.5, // Score threshold (0.0 to 1.0, higher = more strict)
   },
 
@@ -41,8 +41,8 @@ module.exports = {
     allowedOrigins: [
       'http://localhost:5000',
       'http://localhost:3000',
-      'https://YOUR_PROJECT_ID.web.app',
-      'https://YOUR_PROJECT_ID.firebaseapp.com',
+      'https://operator-form.web.app',
+      'https://operator-form.firebaseapp.com',
     ],
   },
 

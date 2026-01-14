@@ -18,7 +18,7 @@ const CONFIG = {
   storageBucket: process.env.STORAGE_BUCKET || process.env.GCLOUD_PROJECT + ".appspot.com",
   allowedOrigins: (process.env.ALLOWED_ORIGINS || "").split(",").filter(Boolean),
   recaptchaSecretKey: process.env.RECAPTCHA_SECRET_KEY,
-  region: "asia-south1",
+  region: "europe-west3",
   video: {
     minDurationSeconds: 300, // 5 minutes
     maxDurationSeconds: 900, // 15 minutes
