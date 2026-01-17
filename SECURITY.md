@@ -156,7 +156,7 @@ git push origin --force --all
 4. ✅ Never commit service account keys
 5. ✅ Rotate keys if accidentally exposed
 
-### For Intern/Contributor:
+### For External Deployments:
 1. ✅ Create your own GCP project
 2. ✅ Generate your own reCAPTCHA keys
 3. ✅ Use `.env.example` to create `.env`

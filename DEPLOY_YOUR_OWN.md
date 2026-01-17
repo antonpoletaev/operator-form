@@ -1,4 +1,4 @@
-# Quick Setup Guide for Interns/Contributors
+# Deploy Your Own Copy
 
 Get this project running on your own GCP account in **15 minutes** (or locally in **5 minutes**).
 
@@ -93,7 +93,7 @@ If you want to test on real cloud infrastructure or share a live URL.
 
 1. Go to: https://console.firebase.google.com
 2. Click "Add project"
-3. Choose a project ID (e.g., `intern-operator-form-test`)
+3. Choose a project ID (e.g., `my-operator-form-test`)
 4. Disable Google Analytics (optional)
 5. Click "Create project"
 
@@ -412,6 +412,6 @@ New to Firebase? Check out:
 
 ---
 
-**Questions?** Check `DEPLOYMENT_NOTES.md` or ask your mentor!
+**Questions?** Check `DEPLOYMENT_NOTES.md` for more detailed troubleshooting!
 
 **Happy coding!** 🚀
