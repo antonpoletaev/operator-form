@@ -28,6 +28,9 @@ const CONFIG = {
 
 /**
  * CORS Middleware
+ * @param {object} req - The request object
+ * @param {object} res - The response object
+ * @return {boolean} True if preflight request was handled
  */
 function setCorsHeaders(req, res) {
   const origin = req.headers.origin;
@@ -52,6 +55,8 @@ function setCorsHeaders(req, res) {
 
 /**
  * Verify reCAPTCHA token
+ * @param {string} token - The reCAPTCHA token to verify
+ * @return {Promise<boolean>} True if verification passes
  */
 async function verifyRecaptcha(token) {
   if (!CONFIG.recaptchaSecretKey || CONFIG.recaptchaSecretKey === "your_recaptcha_secret_key_here") {
