@@ -32,7 +32,8 @@ module.exports = {
   // reCAPTCHA Configuration
   recaptcha: {
     siteKey: '6LeJ2UosAAAAAOguH06PLvf7rYgbpMxKJVPKok0n', // Public key for frontend
-    secretKey: '6LeJ2UosAAAAAA50cbhX910F2g_NUwi_CIyi2aG6', // Secret key for backend (store in .env)
+    // Secret key is stored in functions/.env for security (RECAPTCHA_SECRET_KEY)
+    // Never commit the secret key to version control
     minimumScore: 0.5, // Score threshold (0.0 to 1.0, higher = more strict)
   },
 
