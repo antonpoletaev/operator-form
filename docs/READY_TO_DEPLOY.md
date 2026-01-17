@@ -263,7 +263,7 @@ Expected cost for 200 applications: **~$3/month**
 - **Firebase Docs**: https://firebase.google.com/docs
 - **Function Logs**: `firebase functions:log`
 - **Check this file**: `README.md` (full documentation)
-- **Deployment Checklist**: `DEPLOYMENT_CHECKLIST.md`
+- **Deployment Checklist**: `docs/DEPLOYMENT_CHECKLIST.md`
 
 ---
 

@@ -322,7 +322,7 @@ Save as `setup.sh`, make executable with `chmod +x setup.sh`, then run it.
 
 ### Functions fail to deploy
 
-**Solution**: Add IAM permissions (see `DEPLOYMENT_NOTES.md` for full details):
+**Solution**: Add IAM permissions (see `docs/DEPLOYMENT_NOTES.md` for full details):
 
 ```bash
 PROJECT_NUMBER=$(gcloud projects describe YOUR_PROJECT_ID --format='value(projectNumber)')
@@ -399,7 +399,7 @@ Once you're up and running:
 - **reCAPTCHA Admin**: https://www.google.com/recaptcha/admin
 - **Firebase Docs**: https://firebase.google.com/docs
 - **Project README**: See `README.md` for full documentation
-- **Security Guide**: See `SECURITY.md` for secrets management
+- **Security Guide**: See `docs/SECURITY.md` for secrets management
 
 ---
 
@@ -412,6 +412,6 @@ New to Firebase? Check out:
 
 ---
 
-**Questions?** Check `DEPLOYMENT_NOTES.md` for more detailed troubleshooting!
+**Questions?** Check `docs/DEPLOYMENT_NOTES.md` for more detailed troubleshooting!
 
 **Happy coding!** 🚀
